@@ -2,9 +2,9 @@
 class Warden < Formula
   desc "Warden is a CLI utility for working with docker-compose environments"
   homepage "https://github.com/ytorbyk/warden"
-  version "0.16.1.1"
-  url "https://github.com/ytorbyk/warden/archive/0.16.1.1.tar.gz"
-  sha256 "3a4cb87847b847829384219bd3b5c60feca090ecf0bfeda0f663a9938b6d4bf8"
+  version "0.16.1.2"
+  url "https://github.com/ytorbyk/warden/archive/0.16.1.2.tar.gz"
+  sha256 "49f35023b2b4a18f059b52445e95e46e46acf6d94928ae9dc573bc818e36e2f4"
   head "https://github.com/ytorbyk/warden.git", :branch => "main"
 
   depends_on "gettext"
